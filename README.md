@@ -4,7 +4,7 @@ Software, data and AI. Sydney.
 
 I build full-stack products, data pipelines and AI tools, and I check the work before it ships. Master of Data Science and Innovation (Artificial Intelligence), University of Technology Sydney, completed November 2026.
 
-**Portfolio:** https://arshh-mansuri.github.io/portfolio/  
+**Site:** https://arshh-mansuri.github.io  
 **LinkedIn:** https://www.linkedin.com/in/arsh-mansuri-1a67b1246  
 **Email:** arshashfaqhuseinmansuri@gmail.com
 
